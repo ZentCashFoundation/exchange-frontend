@@ -15,7 +15,7 @@
     lart_name.textContent = data[0].last_name;
 
     const date_of_birth = document.getElementById('date_of_birth');
-    date_of_birth.textContent = new Date(data[0].date_of_birth).toLocaleString();
+    date_of_birth.textContent = new Date(data[0].date_of_birth).toLocaleDateString();
 
     const nationality = document.getElementById('nationality');
     nationality.textContent = data[0].nationality;
@@ -39,13 +39,13 @@
    document_country.textContent = data[0].document_country;
 
    const document_expire = document.getElementById('document_expire');
-   document_expire.textContent = new Date(data[0].document_expire).toLocaleString();
+   document_expire.textContent = new Date(data[0].document_expire).toLocaleDateString();
 
    const updated_at = document.getElementById('last_update');
-   updated_at.textContent = new Date(data[0].updated_at).toLocaleString();
+   updated_at.textContent = new Date(data[0].updated_at).toLocaleDateString();
 
    const verified_at = document.getElementById('verification_date');
-   verified_at.textContent = new Date(data[0].verified_at).toLocaleString();
+   verified_at.textContent = new Date(data[0].verified_at).toLocaleDateString();
 
    const status = document.getElementById('status');
    status.textContent = data[0].status;

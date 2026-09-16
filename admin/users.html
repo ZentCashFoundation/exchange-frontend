@@ -7,7 +7,7 @@
   <link rel="stylesheet" type="text/css" href="../assets/vendors/bootstrap/css/bootstrap.min.css">
   <link rel="stylesheet" type="text/css" href="../assets/css/fonts.css">
   <link rel="stylesheet" type="text/css" href="../assets/css/main.css">
-  <link rel="stylesheet" type="text/css" href="../assets/css/admin-asset.css">
+  <link rel="stylesheet" type="text/css" href="../assets/css/admin-users.css">
   <link rel="shortcut icon" type="image/x-icon" href="../favicon.ico">
 </head>
 <body>
@@ -39,6 +39,132 @@
 		</div>
 	</div>
 </nav>
-    
+<div id="toast"></div>
+
+<div class="section-users">
+    <!-- HEADER -->
+    <div class="users-top-header">
+        <h1 class="users-title">Users Manager</h1>
+    </div>
+    <!-- CARD -->  
+        <div class="users-card">
+            <div class="row">
+                    <div class="users-list-full-row users-list-full-header">
+                        <div>User ID</div>
+                        <div>Username</div>
+                        <div>Email</div>
+						<div>Active</div>
+						<div>Role</div>
+                        <div>KYC ID</div>
+                        <div>Country</div>
+                        <div>City</div>
+                        <div>Postal Code</div>
+                        <div>Status</div>
+                        <div>Address Line 1</div>
+                        <div>First Name</div>
+                        <div>Last Name</div>
+                        <div>Date of Birth</div>
+                        <div>Nationality</div>
+                        <div>Document Type</div>
+                        <div>Document Country</div>
+                        <div>Document Expire</div>
+                        <div>Document Path</div>
+                        <div>Created At</div>
+                        <div>Updated At</div>
+                        <div>Verified At</div>
+                        <div>Rejected At</div>
+                        <div>Rejected Reason</div>
+                    </div>    
+                    <div id="users-list-full-container-body"></div>
+                    <div class="row">
+                        <div class="col-12 col-sm-6 col-md-6 col-lg-6">
+                            <label class="delete-user-id" for="delete-user-id">Delete user KYC information:</label>
+					        <input type="text" id="delete-user-id" placeholder="Please enter a user ID to delete your KYC information">
+                            <button id="delete-user-btn" onclick="deleteKYCUser()">Remove user KYC</button> 
+                        </div>
+                        <div class="col-12 col-sm-6 col-md-6 col-lg-6">
+                            <label class="active-user-id" for="activeUserID">Set user active status:</label>
+                            <input type="text" id="activeUserID" placeholder="User ID">
+                            <select id="activeUser" placeholder="activeUser">
+                                <option>YES</option>
+                                <option>NO</option>
+                            </select>
+                        </div>     
+                    </div>
+
+                <details name="users-manager">
+                    <summary>
+                        <span class="modify-users-title">Modify Users</span>
+                    </summary> 
+                            <label for="user_id_mod">User ID:</label>
+                            <input class="form-control" id="user_id_mod" placeholder="User ID">
+                            <label for="field">Field:</label>
+                            <select class="form-control" id="field" placeholder="Field">
+                                <option>email</option>
+                                <option>username</option> 
+                                <option>active</option>
+                                <option>role</option>
+                                <option>status</option>
+                                <option>first_name</option>
+                                <option>last_name</option>
+                                <option>date_of_birth</option>
+                                <option>nationality</option>
+                                <option>address_line1</option>
+                                <option>postal_code</option>
+                                <option>country</option>
+                                <option>document_type</option>
+                                <option>document_country</option>
+                                <option>document_expire</option>
+                                <option>document_path</option>
+                                <option>verified_at</option>
+                                <option>rejected_at</option>
+                                <option>rejection_reason</option>
+                                <option>reviewed_by</option>                                                              
+                            </select>
+                            <label for="value">Value:</label>
+                            <input class="form-control"	id="value" placeholder="Value">
+                            <div class="modify-user-button">
+                                <button  onclick="sendModifyUser()"> Modify User</button>
+                            </div>
+                </details>
+            </div>
+    </div>
+</div>
+
+<a href="./" class="section-return-page"></a>
+
+<section class="footer">
+	<div class="row">
+	    <div class="col-12 col-sm-12 col-md-12 col-lg-6 text-center">
+            <img class="footer-logo" loading="lazy"  alt="libreswapnet-wordmark" src="../assets/images/libreswapnet-wordmark.png">
+            <p class="footer-description"></p>
+        </div>
+        <div class="col-12 col-sm-12 col-md-12 col-lg-6">
+            <div class="row">
+                <div class="col-12 col-sm-6 col-md-6 col-lg-6">
+                  <h4>Resources</h4>
+				  <a class="footer-item" href="../system-status.html">System Status</a>
+                  <a class="footer-item" href="../fees.html">Fees</a>
+				  <a class="footer-item" href="../listing.html">Listing</a>                
+				</div>   
+				<div class="col-12 col-sm-6 col-md-6 col-lg-6"> 
+                  <h4>Legal</h4>
+                  <a class="footer-item" href="../cookie-policy.html">Cookie Policy</a>
+                  <a class="footer-item" href="../privacy-policy.html">Privacy Policy</a>
+                  <a class="footer-item" href="../terms-of-service.html">Terms of Service</a>
+                </div>
+            </div>  
+        </div>
+		<hr>
+		<div class="footer-copyright">		     
+		<p>Copyright © <span id="currentyear">2026</span> LibreSwapNet. All rights reserved.</p>
+		</div>
+	</div>		
+</section>
+    <script src="../assets/vendors/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../assets/js/api.js"></script> 
+    <script src="../assets/js/main.js"></script>
+	<script src="../assets/js/admin-api.js"></script>  
+	<script src="../assets/js/admin-users.js"></script>
 </body>
 </html>

@@ -152,3 +152,60 @@ async function getMarketList() {
         };
         return data.markets;
 }
+
+async function getKYCUsers() {
+        const res = await fetch(API + "/exchange/admin/user/kyc", {
+            method: "GET",
+            headers: {
+                "Accept": "application/json",
+                "Content-Type": "application/json",
+                "Authorization": `Bearer ` + token
+            }
+        });
+        const data = await res.json();
+        if (data.error) {
+            showToast(data.error, "error");
+        };
+        return data.users;
+}
+
+async function KYCUserDelete(userId) {
+        const res = await fetch(API + "/exchange/admin/user/kyc/delete", {
+            method: "DELETE",
+            headers: {
+                "Accept": "application/json",
+                "Content-Type": "application/json",
+                "Authorization": `Bearer ` + token
+            },
+            body: JSON.stringify({ 
+                targetUserId: `${userId}`
+            })    
+        });
+
+        const data = await res.json();
+
+        return data;
+
+}
+
+async function modifyUserKYC(userId, field, value) {
+        const res = await fetch(API + "/exchange/admin/user/kyc/modify", {
+            method: "POST",
+            headers: {
+                "Accept": "application/json",
+                "Content-Type": "application/json",
+                "Authorization": `Bearer ` + token
+            },
+            body: JSON.stringify({ 
+                user_id: `${userId}`,
+                field: `${field}`,
+                value: `${value}`
+            })    
+        });
+
+        const data = await res.json();
+        if (data.error) {
+            showToast(data.error, "error");
+        };
+        return data
+}        
