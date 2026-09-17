@@ -31,6 +31,12 @@
     padding: 2rem;
 }
 
+.users-list-title{
+    font-size: 2.5rem;
+    color: #fff;
+    margin-bottom: 1rem;
+}
+
 .users-list-full-header{
     background:#161a25;
     min-height:56px;
@@ -65,6 +71,144 @@
     font-size:14px;
 }
 
+.users-administration-header {
+    margin-top: 2rem;
+    margin-bottom: 3rem;
+}
+
+.users-administration-content {
+    justify-content: center;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 3rem;
+}
+
+.delete-user-kyc-information-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(ellipse at bottom, #435e7e 5%, #000000 95%);
+    padding: 2rem;
+    border-radius: 1rem;
+    margin-bottom: 3rem;
+}
+
+.active-user-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(ellipse at bottom, #435e7e 5%, #000000 95%);
+    padding: 2rem;
+    border-radius: 1rem;
+    margin-bottom: 3rem;
+}
+
+.user-customization-data-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(ellipse at bottom, #435e7e 5%, #000000 95%);
+    padding: 2rem;
+    border-radius: 1rem;
+    margin-top: 2rem;
+}
+
+.user-customization-subtitle {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #ffffff;
+    margin-bottom: 0.5rem;
+}
+
+.active-user-id-form {
+    display: inline-flex;
+}
+
+.delete-user-id{
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #ffffff;
+    margin-bottom: 1rem;
+}
+
+.active-user-id{
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #ffffff;
+    margin-bottom: 1rem;
+}
+
+#activeUser {
+    margin-left: 1rem;
+    margin-right: 1rem;
+    border-radius: 3px;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+.delete-user-kyc-information-content button {
+    padding: 22px 22px;
+    background: linear-gradient(180deg, #464f66 0%, #0f1320 100%);
+    border: 1px solid #3f434b;
+    border-radius: 18px;
+    margin-top: 22px;
+    margin-bottom: 22px;
+    text-align: center;
+    color: #f2f2f2;
+    font-weight: 500;
+    font-size: large;
+}
+
+.active-user-content button {
+    padding: 22px 22px;
+    background: linear-gradient(180deg, #464f66 0%, #0f1320 100%);
+    border: 1px solid #3f434b;
+    border-radius: 18px;
+    margin-top: 22px;
+    margin-bottom: 22px;
+    text-align: center;
+    color: #f2f2f2;
+    font-weight: 500;
+    font-size: large;
+}
+
+.modify-user-button button {
+    padding: 22px 22px;
+    background: linear-gradient(180deg, #464f66 0%, #0f1320 100%);
+    border: 1px solid #3f434b;
+    border-radius: 18px;
+    margin-top: 22px;
+    margin-bottom: 22px;
+    text-align: center;
+    color: #f2f2f2;
+    font-weight: 500;
+    font-size: large;
+}
+
+.delete-user-kyc-information-content button:hover {
+    transform: scale(1.05);
+    background: linear-gradient(180deg, #3a425a 0%, #0f1320 100%);
+}
+
+.active-user-content button:hover {
+    transform: scale(1.05);
+    background: linear-gradient(180deg, #3a425a 0%, #0f1320 100%);
+}
+
+.modify-user-button button:hover {
+    transform: scale(1.05);
+    background: linear-gradient(180deg, #3a425a 0%, #0f1320 100%);
+}
+
+.user-customization-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #ffffff;
+    margin-bottom: 1rem;
+}
 
 .section-return-page {
     min-height: 3rem;

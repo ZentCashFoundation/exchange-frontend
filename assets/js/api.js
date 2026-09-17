@@ -4,6 +4,7 @@
 const API = "https://superblockchain.zapto.org/example-api";
 var token = localStorage.getItem("token") || null;
 var tokenDate = localStorage.getItem("token-date") || null;
+var tokenRole = localStorage.getItem("token-role") || null;
 let gameSessionId = null;
 
 const toast = document.getElementById("toast");
@@ -22,6 +23,7 @@ function showToast(text, type = "success") {
 if (Number(tokenDate) + 7200000 < Date.now()) {  
     localStorage.removeItem("token");
     localStorage.removeItem("token-date");
+    localStorage.removeItem("token-role");
 }
 
 let sessionExpiring = false;
@@ -32,6 +34,7 @@ async function outSession() {
         sessionExpiring = true;
         localStorage.removeItem("token");
         localStorage.removeItem("token-date");
+        localStorage.removeItem("token-role");
         showToast("Session expired, please login again", "error");
         setTimeout(() => location.reload(), 1500);
     }
@@ -81,8 +84,10 @@ async function login() {
     }
 
     token = data.token;
+    role = data.role;
     localStorage.setItem("token", token);
     localStorage.setItem("token-date", Date.now());
+    localStorage.setItem("token-role", role);
     location.href = "./";
 }
 

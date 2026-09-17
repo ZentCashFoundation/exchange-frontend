@@ -1,3 +1,7 @@
+if (tokenRole !== "admin") {
+        window.location.href = "/";
+}
+
 async function marketsListFull() {
     const data = await getMarketList();
 	

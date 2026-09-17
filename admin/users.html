@@ -49,56 +49,66 @@
     <!-- CARD -->  
         <div class="users-card">
             <div class="row">
-                    <div class="users-list-full-row users-list-full-header">
-                        <div>User ID</div>
-                        <div>Username</div>
-                        <div>Email</div>
-						<div>Active</div>
-						<div>Role</div>
-                        <div>KYC ID</div>
-                        <div>Country</div>
-                        <div>City</div>
-                        <div>Postal Code</div>
-                        <div>Status</div>
-                        <div>Address Line 1</div>
-                        <div>First Name</div>
-                        <div>Last Name</div>
-                        <div>Date of Birth</div>
-                        <div>Nationality</div>
-                        <div>Document Type</div>
-                        <div>Document Country</div>
-                        <div>Document Expire</div>
-                        <div>Document Path</div>
-                        <div>Created At</div>
-                        <div>Updated At</div>
-                        <div>Verified At</div>
-                        <div>Rejected At</div>
-                        <div>Rejected Reason</div>
-                    </div>    
-                    <div id="users-list-full-container-body"></div>
-                    <div class="row">
-                        <div class="col-12 col-sm-6 col-md-6 col-lg-6">
+                <div class="users-list-header">
+                    <h1 class="users-list-title">Users List</h1>
+                </div>
+                <div class="users-list-full-row users-list-full-header">
+                    <div>User ID</div>
+                    <div>Username</div>
+                    <div>Email</div>
+					<div>Active</div>
+					<div>Role</div>
+                    <div>KYC ID</div>
+                    <div>Country</div>
+                    <div>City</div>
+                    <div>Postal Code</div>
+                    <div>Status</div>
+                    <div>Address Line 1</div>
+                    <div>First Name</div>
+                    <div>Last Name</div>
+                    <div>Date of Birth</div>
+                    <div>Nationality</div>
+                    <div>Document Type</div>
+                    <div>Document Country</div>
+                    <div>Document Expire</div>
+                    <div>Document Path</div>
+                    <div>Created At</div>
+                    <div>Updated At</div>
+                    <div>Verified At</div>
+                    <div>Rejected At</div>
+                    <div>Rejected Reason</div>
+                </div>    
+                <div id="users-list-full-container-body"></div>
+                <div class="users-administration-header">
+                    <h1 class="users-administration-title">Users Administration</h1>
+                </div>
+                <div class="row users-administration-content">
+                    <div class="col-12 col-sm-6 col-md-6 col-lg-6">
+                        <div class="delete-user-kyc-information-content">
                             <label class="delete-user-id" for="delete-user-id">Delete user KYC information:</label>
-					        <input type="text" id="delete-user-id" placeholder="Please enter a user ID to delete your KYC information">
-                            <button id="delete-user-btn" onclick="deleteKYCUser()">Remove user KYC</button> 
-                        </div>
-                        <div class="col-12 col-sm-6 col-md-6 col-lg-6">
-                            <label class="active-user-id" for="activeUserID">Set user active status:</label>
-                            <input type="text" id="activeUserID" placeholder="User ID">
-                            <select id="activeUser" placeholder="activeUser">
-                                <option>YES</option>
-                                <option>NO</option>
-                            </select>
+                            <input class="form-control" type="text" id="delete-user-id" placeholder="Please enter a user ID to delete your KYC information">
+                            <button id="delete-user-btn" onclick="deleteKYCUser()">Remove user KYC</button>
                         </div>     
                     </div>
-
-                <details name="users-manager">
-                    <summary>
-                        <span class="modify-users-title">Modify Users</span>
-                    </summary> 
-                            <label for="user_id_mod">User ID:</label>
+                    <div class="col-12 col-sm-6 col-md-6 col-lg-6">
+                        <div class="active-user-content">
+                            <label class="active-user-id" for="activeUserID">Set user status:</label>
+                            <div class="active-user-id-form">
+                                <input class="form-control"type="text" id="activeUserID" placeholder="User ID">   
+                                <select id="activeUser" placeholder="activeUser">
+                                    <option>YES</option>
+                                    <option>NO</option>
+                                </select>
+                            </div>     
+                            <button id="active-user-btn" onclick="setUserActiveStatus()">Set User Active Status</button>
+                        </div>    
+                    </div> 
+                    <div class="col-12 col-sm-6 col-md-6 col-lg-6">
+                        <div class="user-customization-data-content">
+                            <p class="user-customization-title">Modify User Data</p>
+                            <label class="user-customization-subtitle" for="user_id_mod">User ID:</label>
                             <input class="form-control" id="user_id_mod" placeholder="User ID">
-                            <label for="field">Field:</label>
+                            <label class="user-customization-subtitle" for="field">Field:</label>
                             <select class="form-control" id="field" placeholder="Field">
                                 <option>email</option>
                                 <option>username</option> 
@@ -121,14 +131,16 @@
                                 <option>rejection_reason</option>
                                 <option>reviewed_by</option>                                                              
                             </select>
-                            <label for="value">Value:</label>
+                            <label class="user-customization-subtitle" for="value">Value:</label>
                             <input class="form-control"	id="value" placeholder="Value">
                             <div class="modify-user-button">
                                 <button  onclick="sendModifyUser()"> Modify User</button>
-                            </div>
-                </details>
+                            </div> 
+                        </div>    
+                    </div>
+                </div>
             </div>
-    </div>
+        </div>
 </div>
 
 <a href="./" class="section-return-page"></a>

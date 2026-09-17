@@ -1,3 +1,7 @@
+if (tokenRole !== "admin") {
+        window.location.href = "/";
+}
+
 async function addAsset(ticker, name_asset, type, network_default, rpc_url, decimals, facial_decimals, contract_address, requires_memo, confirmations_required, explorer_tx_url, explorer_address_url, deposit_enabled, withdraw_enabled, trade_enabled, maintenance_mode, min_deposit, min_withdraw, withdraw_fee, network_fee, usd_value, icon_url, website, coinmarketcap, coingecko) {
         const res = await fetch(API + "/exchange/admin/asset/add", {
             method: "POST",

@@ -1,4 +1,5 @@
-if (!token) {
+
+if (tokenRole !== "admin") {
         window.location.href = "/";
 }
 
@@ -80,9 +81,13 @@ async function deleteKYCUser() {
     }
     await KYCUserDelete(userIdToDelete);
 
-}    
+}  
 
-getKYCUsersListFull();
+async function setUserActiveStatus() {
+    const userIdToModify = document.getElementById("activeUserID").value;
+    const activeStatus = document.getElementById("activeUser").value;
+}
+
 
 async function sendModifyUser() {
     const userIdToModify = document.getElementById("user_id_mod").value;
@@ -92,3 +97,4 @@ async function sendModifyUser() {
     modifyUserKYC(userIdToModify, fieldToModify, valueToModify);
 }
 
+getKYCUsersListFull();
